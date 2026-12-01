@@ -1,4 +1,4 @@
-FROM node:24.23.0-bookworm@sha256:cc20f01f0ea153efb1ec65804424f45637920784bba93874171d228c386fcb5f AS base
+FROM node:26.14.0-bookworm@sha256:a267362a914c45558402f13d3060af8fabefaee587799f2bb03f688108779f4d AS base
 USER node
 WORKDIR /home/node/app
 COPY package*.json ./
